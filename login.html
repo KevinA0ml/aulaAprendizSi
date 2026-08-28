@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingresar - Planeta Escolar</title>
+    <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body class="pagina-login">
+    <header>
+        <div class="logo">🪐 Planeta Escolar</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="login.html">Ingresar</a>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <div class="card">
+            <h2>Iniciar Sesión</h2>
+
+            <div id="mensajeError" class="login-error"></div>
+
+            <form id="formLogin">
+                <div class="form-group">
+                    <label for="campoUsuario">Usuario o Correo:</label>
+                    <input type="text" id="campoUsuario" name="usuario" placeholder="Ingresa tu usuario" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="campoClave">Contraseña:</label>
+                    <input type="password" id="campoClave" name="clave" placeholder="••••••••" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn-login">Entrar al Aula</button>
+            </form>
+
+            <div class="login-ayuda">
+                <strong>Usuarios de prueba:</strong><br>
+                Profesor → <code>cramirez</code> / <code>profe2026</code><br>
+                Alumna → <code>sofia</code> / <code>sofia123</code><br>
+                Admin → <code>admin</code> / <code>admin123</code><br>
+                <em>La lista completa está en <code>assets/js/usuarios.js</code>.</em>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Planeta Escolar - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="assets/js/usuarios.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script>
+        document.getElementById('formLogin').addEventListener('submit', procesarIngreso);
+    </script>
+</body>
+</html>

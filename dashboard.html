@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🪐 Planeta Escolar: Cuentos, Leyendas, Voces y Más</title>
+    <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🪐 Planeta Escolar</div>
+        <div class="header-derecha">
+            <span class="usuario-activo" id="usuarioActivo"></span>
+            <button type="button" id="btnCerrarSesion" class="btn-danger">Cerrar Sesión</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="welcome-card">
+            <h1>🪐 Bienvenidos a Planeta Escolar: Cuentos, Leyendas, Voces y Más 🌍</h1>
+            <p>Disfruta de historias mágicas, leyendas tradicionales, divertidos chistes y el rincón especial de nuestra comunidad escolar.</p>
+        </div>
+
+        <!-- ZONA DE ENTREVISTAS Y PUBLICACIONES DE PROFESORES -->
+        <h2 class="section-title">👩‍🏫 Rincón de Entrevistas y Avisos de Profesores</h2>
+
+        <div id="contenedor-entrevistas">
+            <div class="story-card">
+                <button class="btn-eliminar-profe">🗑️ Eliminar</button>
+                <div class="story-illustration">🎙️🍎✨</div>
+                <h3>Entrevista Destacada: El valor de la lectura escolar</h3>
+                <p><strong>Profesor Carlos Ramírez:</strong> "Fomentar la lectura de mitos y leyendas tradicionales en los niños no solo estimula su imaginación, sino que refuerza el amor por nuestras raíces culturales y fortalece la comprensión lectora desde temprana edad."</p>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <h3 style="color: #b45309; margin-top:0;">📝 Panel de Publicación Docente</h3>
+            <p style="font-size: 14px; color: #78350f;">Estimado profesor, utiliza este espacio para publicar avisos, notas informativas o entrevistas para la comunidad escolar.</p>
+            <form id="formEntrevista">
+                <div class="form-group">
+                    <label for="nombreProfe">Nombre del Profesor / Cargo:</label>
+                    <input type="text" id="nombreProfe" placeholder="Ej: Prof. María Gómez - Directora" required>
+                </div>
+                <div class="form-group">
+                    <label for="tituloProfe">Título de la Entrevista o Noticia:</label>
+                    <input type="text" id="tituloProfe" placeholder="Ej: Entrevista sobre los proyectos de ciencias" required>
+                </div>
+                <div class="form-group">
+                    <label for="textoProfe">Contenido / Mensaje Completo:</label>
+                    <textarea id="textoProfe" rows="4" placeholder="Escribe la entrevista o el comunicado oficial aquí..." required></textarea>
+                </div>
+                <button type="submit" class="btn-subir">📢 Publicar en el Portal</button>
+            </form>
+        </div>
+
+
+        <!-- SECCIÓN 1: CUENTOS INFANTILES -->
+        <h2 class="section-title">🏰 Cuentos Infantiles Clásicos</h2>
+
+        <!-- Hansel y Gretel -->
+        <div class="story-card">
+            <div class="story-illustration">🏡🌲🍫</div>
+            <h3>Hansel y Gretel</h3>
+            <p>Cerca de un gran bosque vivía un pobre leñador con sus dos hijos: Hansel y Gretel. Como la familia apenas tenía dinero para comer, una noche Hansel y Gretel escucharon a su padre preocupado. Hansel, para no perderse si salían al bosque, guardó migas de pan en sus bolsillos.
+
+Al día siguiente, Hansel fue dejando un caminito de migas de pan. Sin embargo, los pajaritos se comieron las migas y los niños se perdieron. Tras caminar mucho, llegaron a un claro donde descubrieron una casa hecha enteramente de galletas, caramelos y chocolate.
+
+De la casita salió una viejita que parecía amable, pero era una malvada bruja. Gretel, demostrando gran valor, esperó el momento adecuado y empujó a la bruja dentro del horno para rescatar a su hermano. Encontraron un cofre con tesoros y lograron regresar a su hogar, viviendo felices para siempre.</p>
+
+            <div class="opiniones-box">
+                <h4 style="color:#0369a1; margin-top:0;">💬 Opiniones de los Estudiantes</h4>
+                <div class="lista-opiniones">
+                    <div class="opinion-item"><strong>Carlos (4to A):</strong> ¡Gretel fue muy valiente al salvar a su hermano!</div>
+                </div>
+                <form class="comment-form">
+                    <input type="text" placeholder="Tu nombre y grado (Ej: Sofía - 3ro B)" required>
+                    <textarea rows="2" placeholder="Escribe tu opinión sobre este cuento..." required></textarea>
+                    <button type="submit" class="btn-comentar">💬 Enviar Opinión</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Caperucita Roja -->
+        <div class="story-card">
+            <div class="story-illustration">🧺🔴🐺</div>
+            <h3>Caperucita Roja</h3>
+            <p>Había una vez una niña dulce que siempre llevaba una capa de color rojo que le había regalado su abuelita. Un día, su madre le pidió que llevara una cesta con pastelitos y miel a su abuelita, quien vivía al otro lado del espeso bosque.
+
+Antes de partir, su madre le advirtió que no se apartara del sendero principal ni hablara con extraños. En el camino, Caperucita se encontró con el lobo feroz, quien le preguntó a dónde iba. La niña, muy confiada, le contó el destino de su abuelita.
+
+El astuto lobo tomó un atajo más corto y llegó primero a la casa de la abuelita, a quien encerró en el armario. Luego se disfrazó con su ropa y se metió en la cama a esperar a la niña. Cuando Caperucita llegó, notó que su abuelita tenía ojos, orejas y dientes muy grandes, momento en el cual el lobo saltó para asustarla. Por fortuna, un leñador que pasaba cerca escuchó los gritos, entró corriendo y ahuyentó al lobo para siempre.</p>
+
+            <div class="opiniones-box">
+                <h4 style="color:#0369a1; margin-top:0;">💬 Opiniones de los Estudiantes</h4>
+                <div class="lista-opiniones">
+                    <div class="opinion-item"><strong>Valeria (3ro):</strong> Aprendí que no debemos hablar con extraños en el camino.</div>
+                </div>
+                <form class="comment-form">
+                    <input type="text" placeholder="Tu nombre y grado" required>
+                    <textarea rows="2" placeholder="Escribe tu opinión sobre este cuento..." required></textarea>
+                    <button type="submit" class="btn-comentar">💬 Enviar Opinión</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Los Tres Cerditos -->
+        <div class="story-card">
+            <div class="story-illustration">🧱🏠🐷</div>
+            <h3>Los Tres Cerditos y el Lobo</h3>
+            <p>En un hermoso valle vivían tres hermanos cerditos que querían construir sus propias casas para protegerse del lobo feroz. El hermano más pequeño, que era muy perezoso, construyó su casa rápidamente con paja. El hermano mediano la hizo un poco más resistente usando madera. El hermano mayor, trabajador y responsable, decidió construir su casa con ladrillos y cemento, tardando varios días en terminarla.
+
+Un día apareció el lobo feroz y hambriento. Primero sopló con todas sus fuerzas la casa de paja, y esta se desmoronó al instante; el cerdito huyó despavorido a refugiarse a la casa de madera. El lobo se dirigió entonces a la casa de madera y sopló con tanta furia que los tablones volaron por los aires.
+
+Los dos cerditos corrieron asustados hasta la casa de ladrillos de su hermano mayor. El lobo sopló y sopló hasta quedarse sin aliento, pero la casa de ladrillos ni siquiera se movió. Al final, el lobo intentó entrar por la chimenea, pero cayó directo sobre una olla de agua caliente y huyó aullando de dolor, enseñándoles a los cerditos el valor del esfuerzo y el trabajo duro.</p>
+
+            <div class="opiniones-box">
+                <h4 style="color:#0369a1; margin-top:0;">💬 Opiniones de los Estudiantes</h4>
+                <div class="lista-opiniones">
+                    <div class="opinion-item"><strong>Diego (5to A):</strong> El hermano mayor demostró que hacer las cosas bien da buenos resultados.</div>
+                </div>
+                <form class="comment-form">
+                    <input type="text" placeholder="Tu nombre y grado" required>
+                    <textarea rows="2" placeholder="Escribe tu opinión sobre este cuento..." required></textarea>
+                    <button type="submit" class="btn-comentar">💬 Enviar Opinión</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- El Elefante Sabio -->
+        <div class="story-card">
+            <div class="story-illustration">🐘🌊🌿</div>
+            <h3>El Elefante Sabio y el Gran Río</h3>
+            <p>En una calurosa selva africana vivía Bernardo, un enorme elefante conocido por su gran sabiduría y amabilidad. Un verano, la sequía afectó a toda la selva y el gran río comenzó a secarse. Todos los animales pequeños estaban asustados porque no encontraban agua. Bernardo decidió guiar a todos hacia la cueva de las montañas profundas.
+
+Durante el viaje, ayudó a los monos y compartió la sombra de sus orejas con los pajaritos. Tras dos días, llegaron a la cueva y encontraron una enorme laguna cristalina. Todos aprendieron que la paciencia y el trabajo en equipo superan cualquier dificultad.</p>
+
+            <div class="opiniones-box">
+                <h4 style="color:#0369a1; margin-top:0;">💬 Opiniones de los Estudiantes</h4>
+                <div class="lista-opiniones">
+                    <div class="opinion-item"><strong>Mateo (5to):</strong> Me encantó cómo Bernardo ayudó a todos los animalitos.</div>
+                </div>
+                <form class="comment-form">
+                    <input type="text" placeholder="Tu nombre y grado" required>
+                    <textarea rows="2" placeholder="Escribe tu opinión sobre este cuento..." required></textarea>
+                    <button type="submit" class="btn-comentar">💬 Enviar Opinión</button>
+                </form>
+            </div>
+        </div>
+
+
+        <!-- SECCIÓN 2: LEYENDAS TRADICIONALES -->
+        <h2 class="section-title">👻 Leyendas Tradicionales y Misteriosas</h2>
+
+        <!-- La Llorona -->
+        <div class="story-card">
+            <div class="story-illustration">👻💧🌕</div>
+            <h3>La Llorona</h3>
+            <p>Cuentan las abuelas en las noches oscuras de luna llena que por las cercanías de los ríos y lagos se escucha vagar a una mujer vestida con un largo ropaje blanco y velo oscuro. Es el alma en pena de "La Llorona", quien deambula buscando desesperadamente a sus hijos con un lamento desgarrador que dice: "¡Ay, mis hijos...!".
+
+Según la tradición oral, hace muchos años esta mujer vivía cerca de la ribera. Hoy en día, su historia se cuenta con respeto a los más jóvenes para recordarles la importancia de obedecer a los padres y mantenerse seguros en casa cuando cae la noche.</p>
+
+            <div class="opiniones-box">
+                <h4 style="color:#0369a1; margin-top:0;">💬 Opiniones de los Estudiantes</h4>
+                <div class="lista-opiniones">
+                    <div class="opinion-item"><strong>Mariana (6to):</strong> Esta leyenda da un poco de miedo pero es muy interesante escucharla.</div>
+                </div>
+                <form class="comment-form">
+                    <input type="text" placeholder="Tu nombre y grado" required>
+                    <textarea rows="2" placeholder="Escribe tu opinión sobre esta leyenda..." required></textarea>
+                    <button type="submit" class="btn-comentar">💬 Enviar Opinión</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- El Sombrerón -->
+        <div class="story-card">
+            <div class="story-illustration">🎩🎸🌙</div>
+            <h3>El Sombrerón</h3>
+            <p>Se cuenta en los pueblos antiguos que aparece un hombre misterioso, de estatura muy baja, vestido completamente de negro y con un sombrero gigante de ala ancha que le cubre casi todo el rostro. Viaja montado en hermosas mulas negras y lleva consigo una pequeña guitarra con la que toca melodías encantadoras a altas horas de la madrugada.
+
+La leyenda dice que el Sombrerón se aparece ante las personas de hermosa cabellera larga, a quienes les entona canciones dulces para hechizarlas y trenzarles el cabello de formas imposibles de deshacer, convirtiéndose en uno de los personajes más enigmáticos del folclore.</p>
+
+            <div class="opiniones-box">
+                <h4 style="color:#0369a1; margin-top:0;">💬 Opiniones de los Estudiantes</h4>
+                <div class="lista-opiniones">
+                    <div class="opinion-item"><strong>Esteban (5to):</strong> ¡Qué personaje tan extraño con ese sombrero tan grande!</div>
+                </div>
+                <form class="comment-form">
+                    <input type="text" placeholder="Tu nombre y grado" required>
+                    <textarea rows="2" placeholder="Escribe tu opinión sobre esta leyenda..." required></textarea>
+                    <button type="submit" class="btn-comentar">💬 Enviar Opinión</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- El Cadejo -->
+        <div class="story-card">
+            <div class="story-illustration">🐕‍🦺👻🔦</div>
+            <h3>El Cadejo</h3>
+            <p>La leyenda habla de un misterioso animal con forma de perro que cuida a los caminantes nocturnos. Existen dos versiones populares: el cadejo blanco, que es bondadoso y protege a los viajeros solitarios de los peligros de la noche; y el cadejo negro, que representa las tentaciones y acecha a quienes caminan por malos pasos.
+
+Los abuelos aseguran que si te encuentras con el cadejo blanco, este te acompañará fielmente hasta la puerta de tu casa para asegurarse de que llegues a salvo sano y salvo.</p>
+
+            <div class="opiniones-box">
+                <h4 style="color:#0369a1; margin-top:0;">💬 Opiniones de los Estudiantes</h4>
+                <div class="lista-opiniones">
+                    <div class="opinion-item"><strong>Paola (4to):</strong> Me gustaría cruzarme con el cadejo blanco para que me proteja.</div>
+                </div>
+                <form class="comment-form">
+                    <input type="text" placeholder="Tu nombre y grado" required>
+                    <textarea rows="2" placeholder="Escribe tu opinión sobre esta leyenda..." required></textarea>
+                    <button type="submit" class="btn-comentar">💬 Enviar Opinión</button>
+                </form>
+            </div>
+        </div>
+
+
+        <!-- SECCIÓN 3: CHISTES DIVERTIDOS -->
+        <h2 class="section-title">😄 Chistes Divertidos para Reír</h2>
+
+        <div class="story-card">
+            <div class="story-illustration">🐟🌊😂</div>
+            <h3>🐟 El Chiste del Pez</h3>
+            <p>— ¿Qué le dice un pez grande a un pez pequeño en el agua?
+— ¡Nada de nada!
+
+— ¿Y qué le responde el pez pequeño?
+— ¡Pues aquí andamos flotando!</p>
+        </div>
+
+        <div class="story-card">
+            <div class="story-illustration">✏️📓😄</div>
+            <h3>✏️ El Chiste del Lápiz</h3>
+            <p>— Mamá, mamá, en el colegio el lápiz me tiene mucha envidia.
+— ¿Por qué dices eso, mi vida?
+— ¡Porque siempre quiere sacarme punta a todo lo que digo!</p>
+        </div>
+
+        <div class="story-card">
+            <div class="story-illustration">🐶🦴🔧</div>
+            <h3>🐶 El Chiste del Perro</h3>
+            <p>— ¿Qué hace un perro con un taladro en la mano?
+— ¡Está buscando la pared para taladrar su hueso de juguete!</p>
+        </div>
+
+        <div class="story-card">
+            <div class="story-illustration">🍎👩‍🏫📋</div>
+            <h3>🍎 El Chiste de la Maestra</h3>
+            <p>— Pepito, ¿sabe conjugar el verbo caminar en tiempo presente?
+— Claro que sí, maestra: Yo camino, tú caminas, él camina...
+— ¡Muy bien, Pepito! Ahora hazlo más rápido en futuro.
+— ¡Correré rapidísimo, maestra!</p>
+        </div>
+
+
+        <!-- ========================================== -->
+        <!-- SECCIONES ADICIONALES (UBICADAS HASTA EL FINAL) -->
+        <!-- ========================================== -->
+
+        <!-- GALERÍA DE PEQUEÑOS ARTISTAS CON SUBIDA DE ARCHIVO -->
+        <h2 class="section-title">🎨 Galería de Pequeños Artistas</h2>
+        <p style="text-align: center; color: #64748b; margin-top: -15px;">¡Sube la foto de tu dibujo o manualidad para compartirlo con toda la escuela!</p>
+
+        <div id="contenedor-arte">
+            <div class="story-card">
+                <button class="btn-eliminar-profe">🗑️ Eliminar</button>
+                <div class="story-illustration">🎨👦👧✨</div>
+                <h3>Mi dibujo de Hansel y Gretel y la casa de dulces</h3>
+                <p><strong>Lucas Pérez (3ro B):</strong> "Me inspiré en el cuento para dibujar la casita de chocolate con caramelo en el techo."</p>
+            </div>
+        </div>
+
+        <div class="form-container-arte">
+            <h3 style="color: #0369a1; margin-top:0;">🖍️ Sube tu Creación Artística</h3>
+            <p style="font-size: 14px; color: #0284c7;">Selecciona la imagen de tu dibujo desde tu dispositivo y compártela.</p>
+            <form id="formArte">
+                <div class="form-group">
+                    <label for="nombreAlumno" style="color: #0369a1;">Tu Nombre y Grado:</label>
+                    <input type="text" id="nombreAlumno" placeholder="Ej: Sofía Martínez - 4to A" required>
+                </div>
+                <div class="form-group">
+                    <label for="tituloArte" style="color: #0369a1;">Título de tu Obra:</label>
+                    <input type="text" id="tituloArte" placeholder="Ej: El Cadejo Blanco protector" required>
+                </div>
+                <div class="form-group">
+                    <label for="archivoArte" style="color: #0369a1;">Selecciona tu Dibujo o Foto (Archivo):</label>
+                    <input type="file" id="archivoArte" accept="image/*" style="background: white; padding: 8px;" required>
+                </div>
+                <div class="form-group">
+                    <label for="textoArte" style="color: #0369a1;">Descripción de tu dibujo:</label>
+                    <textarea id="textoArte" rows="3" placeholder="Cuéntanos en qué te inspiraste..." required></textarea>
+                </div>
+                <button type="submit" class="btn-arte">✨ Subir y Publicar en la Galería</button>
+            </form>
+        </div>
+
+
+        <!-- ADIVINANZAS Y RETOS MENTALES -->
+        <h2 class="section-title">🧩 Rincón de Adivinanzas y Retos</h2>
+
+        <div class="story-card">
+            <div class="story-illustration">🧠🔍❓</div>
+            <h3>Adivinanza #1</h3>
+            <p>Blanca por dentro, verde por fuera. Si quieres que te lo diga, espera.</p>
+            <button class="btn-respuesta">💡 Ver Respuesta</button>
+            <div class="respuesta-oculta">¡Respuesta: La Pera! 🍐</div>
+        </div>
+
+        <div class="story-card">
+            <div class="story-illustration">🦁👑🌿</div>
+            <h3>Adivinanza #2</h3>
+            <p>Tengo una melena larga, soy fuerte y muy veloz, asusto con mi rugido y soy el rey de la selva feroz.</p>
+            <button class="btn-respuesta">💡 Ver Respuesta</button>
+            <div class="respuesta-oculta">¡Respuesta: El León! 🦁</div>
+        </div>
+
+
+        <!-- CIENCIA LOCA - EXPERIMENTOS CASEROS -->
+        <h2 class="section-title">🔬 Ciencia Loca: Experimentos Escolares</h2>
+
+        <div class="story-card">
+            <div class="story-illustration">🌋🧪✨</div>
+            <h3>El Volcán de Bicarbonato (Recomendado por Prof. Ciencia)</h3>
+            <p><strong>Materiales:</strong> Plastilina, una botella pequeña de plástico, bicarbonato de sodio, vinagre y unas gotas de colorante rojo.
+            <br><br>
+            <strong>Pasos sencillos:</strong> Modela la plastilina alrededor de la botella formando una montaña de volcán. Añade dos cucharadas de bicarbonato de sodio y unas gotas de colorante rojo dentro de la botella. Finalmente, vierte un chorrito de vinagre y observa la divertida erupción espumosa segura para hacer en casa con supervisión.</p>
+        </div>
+
+        <div class="story-card">
+            <div class="story-illustration">🎈🧪🌬️</div>
+            <h3>El Globo Inflado sin Soplar</h3>
+            <p><strong>Materiales:</strong> Una botella vacía, vinagre, un globo, bicarbonato de sodio y un embudo pequeño.
+            <br><br>
+            <strong>Pasos sencillos:</strong> Llena un tercio de la botella con vinagre. Pon dos cucharaditas de bicarbonato dentro del globo usando el embudo. Coloca la boca del globo en la boquilla de la botella con mucho cuidado. Levanta el globo para que el bicarbonato caiga dentro del vinagre... ¡y mira cómo el gas que se produce infla el globo solito!</p>
+        </div>
+
+
+        <!-- CALENDARIO DE EVENTOS Y CUMPLEAÑOS -->
+        <h2 class="section-title">📅 Calendario Escolar y Cumpleaños</h2>
+
+        <div class="story-card">
+            <div class="story-illustration">🗓️🎉🎂</div>
+            <h3>Próximos Eventos y Festivales del Mes</h3>
+            <table class="calendario-table">
+                <tr>
+                    <th>Fecha</th>
+                    <th>Evento / Actividad</th>
+                    <th>Lugar</th>
+                </tr>
+                <tr>
+                    <td>10 de Septiembre</td>
+                    <td>Feria de Lectura y Cuentos Tradicionales</td>
+                    <td>Patio Central del Colegio</td>
+                </tr>
+                <tr>
+                    <td>22 de Septiembre</td>
+                    <td>Exhibición de Experimentos "Ciencia Loca"</td>
+                    <td>Laboratorio de Computación</td>
+                </tr>
+                <tr>
+                    <td>30 de Septiembre</td>
+                    <td>Celebración de Cumpleaños del Mes</td>
+                    <td>Comedor Escolar</td>
+                </tr>
+            </table>
+
+            <h4 style="color:#0369a1; margin-top:25px;">🎂 ¡Felicidades a los Cumpleañeros de este Mes!</h4>
+            <div id="lista-cumpleanos">
+                <div class="opinion-item"><strong>Sofía Martínez (4to A):</strong> 12 de Septiembre 🎈</div>
+                <div class="opinion-item"><strong>Mateo Morales (5to B):</strong> 19 de Septiembre 🎂</div>
+                <div class="opinion-item"><strong>Profesor Carlos Ramírez:</strong> 25 de Septiembre 🎉</div>
+            </div>
+        </div>
+
+        <!-- FORMULARIO PARA PUBLICAR CUMPLEAÑOS -->
+        <div class="form-container-cumple">
+            <h3 style="color: #be185d; margin-top:0;">🎂 Publicar Nuevo Cumpleaños</h3>
+            <p style="font-size: 14px; color: #9d174d;">¿Hay un cumpleaños próximo? Agrega al alumno o profesor a la lista de festejados del mes.</p>
+            <form id="formCumple">
+                <div class="form-group">
+                    <label for="nombreCumple" style="color: #be185d;">Nombre y Grado del Alumno / Profesor:</label>
+                    <input type="text" id="nombreCumple" placeholder="Ej: Camila Ruiz - 3ro A" required style="border: 1px solid #fbcfe8;">
+                </div>
+                <div class="form-group">
+                    <label for="fechaCumple" style="color: #be185d;">Fecha de Cumpleaños:</label>
+                    <input type="text" id="fechaCumple" placeholder="Ej: 28 de Septiembre 🎈" required style="border: 1px solid #fbcfe8;">
+                </div>
+                <button type="submit" class="btn-cumple">🎉 Publicar Cumpleaños</button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Planeta Escolar - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="assets/js/usuarios.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

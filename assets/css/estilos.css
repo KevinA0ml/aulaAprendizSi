@@ -1,0 +1,412 @@
+/* ==========================================================
+   Planeta Escolar - Hoja de estilos compartida
+   ========================================================== */
+
+/* ---------- Base ---------- */
+body {
+    font-family: 'Comic Sans MS', 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0fdf4;
+    color: #1e293b;
+}
+
+/* ---------- Encabezado y pie (compartidos) ---------- */
+header {
+    background-color: #0284c7;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { font-size: 24px; font-weight: bold; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0f172a;
+    color: #94a3b8;
+    margin-top: 50px;
+}
+
+.container { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+
+/* ==========================================================
+   PÁGINA DE INICIO
+   ========================================================== */
+body.pagina-inicio { color: #0f172a; }
+
+.hero {
+    background: linear-gradient(rgba(2, 132, 199, 0.8), rgba(2, 132, 199, 0.8)),
+                url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200') center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+.hero h1 { font-size: 40px; margin-bottom: 10px; }
+.hero p { font-size: 20px; margin-bottom: 25px; }
+
+.btn {
+    background-color: #10b981;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    display: inline-block;
+}
+
+/* ==========================================================
+   PÁGINA DE INGRESO
+   ========================================================== */
+body.pagina-login {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+body.pagina-login footer { margin-top: 0; }
+
+.login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+.card h2 { color: #0284c7; margin-bottom: 25px; font-size: 26px; }
+
+.card .form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+.card .form-group label { color: #334155; font-weight: 600; margin-bottom: 8px; }
+
+.btn-login {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-login:hover { background-color: #059669; }
+
+/* Mensaje de error del ingreso */
+.login-error {
+    display: none;
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.login-ayuda {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #64748b;
+    text-align: left;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    padding: 12px;
+}
+.login-ayuda strong { color: #334155; }
+
+/* ==========================================================
+   PANEL PRINCIPAL (DASHBOARD)
+   ========================================================== */
+.welcome-card {
+    background: #fef08a;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    border: 3px solid #facc15;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 28px;
+    color: #0369a1;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+.story-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 2px solid #cbd5e1;
+    position: relative;
+}
+
+/* Contenedor de Dibujitos/Iconos Temáticos */
+.story-illustration {
+    font-size: 65px;
+    text-align: center;
+    background: linear-gradient(135deg, #e0f2fe, #d1fae5);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 2px dashed #38bdf8;
+}
+
+/* Imagen subida por el alumno */
+.uploaded-img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+}
+
+.story-card h3 { color: #0284c7; font-size: 24px; margin-top: 0; }
+.story-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #334155;
+    text-align: justify;
+    white-space: pre-line;
+}
+
+.btn-danger {
+    background-color: #ef4444;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+}
+.btn-danger:hover { background-color: #dc2626; }
+
+/* Botón para eliminar publicaciones o dibujos */
+.btn-eliminar-profe {
+    background-color: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    float: right;
+    font-size: 14px;
+}
+.btn-eliminar-profe:hover { background-color: #fecaca; }
+
+/* Botón revelar respuesta adivinanzas */
+.btn-respuesta {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-respuesta:hover { background-color: #059669; }
+
+.respuesta-oculta {
+    display: none;
+    margin-top: 10px;
+    padding: 10px;
+    background: #e6fffa;
+    border-left: 4px solid #319795;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #234e52;
+}
+
+/* Estilos para opiniones */
+.opiniones-box {
+    margin-top: 25px;
+    border-top: 2px solid #e2e8f0;
+    padding-top: 20px;
+    text-align: left;
+}
+.opinion-item {
+    background: #f8fafc;
+    border-left: 4px solid #10b981;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.comment-form {
+    margin-top: 15px;
+    background: #f0fdf4;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #bbf7d0;
+}
+.comment-form input,
+.comment-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.btn-comentar {
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn-comentar:hover { background-color: #0369a1; }
+
+/* Formularios Interactivos */
+.form-container {
+    background: #fffbeb;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 40px;
+    border: 2px dashed #f59e0b;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.form-container-arte {
+    background: #e0f2fe;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 40px;
+    border: 2px dashed #0284c7;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.form-container-cumple {
+    background: #fdf2f8;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
+    border: 2px dashed #f472b6;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-group { margin-bottom: 15px; text-align: left; }
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #d97706;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #fcd34d;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    background: white;
+}
+
+.btn-subir {
+    background-color: #f59e0b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+.btn-subir:hover { background-color: #d97706; }
+
+.btn-arte {
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+.btn-arte:hover { background-color: #0369a1; }
+
+.btn-cumple {
+    background-color: #ec4899;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+.btn-cumple:hover { background-color: #db2777; }
+
+/* Tablas de Calendario */
+.calendario-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.calendario-table th,
+.calendario-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+.calendario-table th { background-color: #0284c7; color: white; }
+.calendario-table tr:hover { background-color: #f8fafc; }
+
+/* Saludo al usuario que ingresó */
+.usuario-activo { font-size: 14px; font-weight: 600; margin-right: 15px; }
+.header-derecha { display: flex; align-items: center; }
